@@ -23,9 +23,20 @@
       "status": "alive"
     },
     {
+      "url": "https://lit.link/ameart22",
+      "platform": "Lit.link",
+      "status": "alive"
+    },
+    {
       "url": "https://www.facebook.com/ameart22",
       "platform": "Facebook",
       "status": "alive"
+    },
+    {
+      "url": "https://www.facebook.com/li.wei.mao.2025",
+      "platform": "Facebook",
+      "status": "alive",
+      "displayName": "李尾毛"
     },
     {
       "url": "https://www.pixiv.net/users/41444763",
@@ -34,9 +45,15 @@
       "displayName": "晴靄"
     },
     {
-      "url": "https://x.com/ameart22",
+      "url": "https://x.com/ame_art_666",
       "platform": "Twitter (X)",
       "status": "alive"
+    },
+    {
+      "url": "https://x.com/ameart22",
+      "platform": "Twitter (X)",
+      "status": "alive",
+      "displayName": "晴靄"
     },
     {
       "url": "https://x.com/ameart_2",
@@ -46,7 +63,7 @@
     {
       "url": "https://x.com/ameart_sub",
       "platform": "Twitter (X)",
-      "status": "alive",
+      "status": "dead",
       "displayName": "Ame🔞"
     }
   ]
